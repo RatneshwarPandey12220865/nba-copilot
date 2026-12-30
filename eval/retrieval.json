@@ -1,0 +1,244 @@
+[
+ {
+  "query": "How much does the Platinum business card cost per year?",
+  "relevant": [
+   "business_platinum.fee"
+  ]
+ },
+ {
+  "query": "Which card gets me into airport lounges when I fly Delta?",
+  "relevant": [
+   "delta_reserve.lounge",
+   "business_platinum.lounge"
+  ]
+ },
+ {
+  "query": "Does any card give money back on Dell computers?",
+  "relevant": [
+   "business_platinum.software"
+  ]
+ },
+ {
+  "query": "We advertise for staff on Indeed, is there a credit?",
+  "relevant": [
+   "business_platinum.hiring"
+  ]
+ },
+ {
+  "query": "card with a year of no interest on purchases",
+  "relevant": [
+   "blue_business_cash.apr",
+   "blue_business_plus.apr"
+  ]
+ },
+ {
+  "query": "What happens to the cash back rate after I spend fifty thousand on Blue Business Cash?",
+  "relevant": [
+   "blue_business_cash.earn"
+  ]
+ },
+ {
+  "query": "flat rate rebate with no ceiling",
+  "relevant": [
+   "graphite_cash.earn"
+  ]
+ },
+ {
+  "query": "What do extra cards for my staff cost on Graphite?",
+  "relevant": [
+   "graphite_cash.employee"
+  ]
+ },
+ {
+  "query": "single-use card numbers for suppliers with limits",
+  "relevant": [
+   "graphite_cash.virtual"
+  ]
+ },
+ {
+  "query": "4X categories cap on Gold",
+  "relevant": [
+   "business_gold.earn"
+  ]
+ },
+ {
+  "query": "credit for office supplies and UPS shipments",
+  "relevant": [
+   "business_gold.flexcredit"
+  ]
+ },
+ {
+  "query": "website builder subscription reimbursement",
+  "relevant": [
+   "business_gold.software"
+  ]
+ },
+ {
+  "query": "free checked luggage on Delta Gold",
+  "relevant": [
+   "delta_gold.flight"
+  ]
+ },
+ {
+  "query": "What is the Delta Gold fee after the first year?",
+  "relevant": [
+   "delta_gold.fee"
+  ]
+ },
+ {
+  "query": "flight credit after spending ten thousand on Delta Gold",
+  "relevant": [
+   "delta_gold.credits"
+  ]
+ },
+ {
+  "query": "Can I bring a companion on a flight each year?",
+  "relevant": [
+   "delta_reserve.companion"
+  ]
+ },
+ {
+  "query": "MQD boost per dollar on the Reserve card",
+  "relevant": [
+   "delta_reserve.status"
+  ]
+ },
+ {
+  "query": "restaurant credit through Resy",
+  "relevant": [
+   "delta_reserve.credits"
+  ]
+ },
+ {
+  "query": "How many miles per dollar on shipping with the Reserve card?",
+  "relevant": [
+   "delta_reserve.earn"
+  ]
+ },
+ {
+  "query": "discount on Marriott room rates",
+  "relevant": [
+   "marriott_bonvoy.hotel"
+  ]
+ },
+ {
+  "query": "Marriott card free night after renewal",
+  "relevant": [
+   "marriott_bonvoy.freenight"
+  ]
+ },
+ {
+  "query": "points at gas stations",
+  "relevant": [
+   "marriott_bonvoy.earn"
+  ]
+ },
+ {
+  "query": "Hilton Diamond status by spending",
+  "relevant": [
+   "hilton_honors.hotel"
+  ]
+ },
+ {
+  "query": "When does the Hilton welcome offer expire?",
+  "relevant": [
+   "hilton_honors.welcome"
+  ]
+ },
+ {
+  "query": "using the Hilton card abroad, any extra charge?",
+  "relevant": [
+   "hilton_honors.fx"
+  ]
+ },
+ {
+  "query": "borrow money and repay in monthly installments",
+  "relevant": [
+   "line_of_credit.terms"
+  ]
+ },
+ {
+  "query": "is there a penalty for repaying the loan early?",
+  "relevant": [
+   "line_of_credit.fee"
+  ]
+ },
+ {
+  "query": "business bank account that pays interest",
+  "relevant": [
+   "business_checking.earn"
+  ]
+ },
+ {
+  "query": "minimum balance charge on the business account",
+  "relevant": [
+   "business_checking.fee"
+  ]
+ },
+ {
+  "query": "can I carry a balance on the Green card?",
+  "relevant": [
+   "business_green.cashflow"
+  ]
+ },
+ {
+  "query": "Green card yearly price",
+  "relevant": [
+   "business_green.fee"
+  ]
+ },
+ {
+  "query": "spend above my credit limit on Blue Business Plus",
+  "relevant": [
+   "blue_business_plus.cashflow"
+  ]
+ },
+ {
+  "query": "What is the welcome bonus on Gold and how much must I spend?",
+  "relevant": [
+   "business_gold.welcome"
+  ]
+ },
+ {
+  "query": "variable APR on the Marriott card",
+  "relevant": [
+   "marriott_bonvoy.apr"
+  ]
+ },
+ {
+  "query": "get some points back when paying for airfare with points",
+  "relevant": [
+   "business_platinum.airline"
+  ]
+ },
+ {
+  "query": "benefits after a quarter million of spending on Platinum",
+  "relevant": [
+   "business_platinum.highspend"
+  ]
+ },
+ {
+  "query": "Platinum hotel statement credit twice a year",
+  "relevant": [
+   "business_platinum.hotel"
+  ]
+ },
+ {
+  "query": "upgrade list on Delta Platinum",
+  "relevant": [
+   "delta_platinum.flight"
+  ]
+ },
+ {
+  "query": "Graphite sign-up cash",
+  "relevant": [
+   "graphite_cash.welcome"
+  ]
+ },
+ {
+  "query": "does Gold have a spending limit?",
+  "relevant": [
+   "business_gold.cashflow"
+  ]
+ }
+]

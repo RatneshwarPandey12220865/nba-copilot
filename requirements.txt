@@ -1,0 +1,11 @@
+pandas>=2.2
+numpy
+pyarrow
+scipy
+scikit-learn>=1.5
+joblib
+sentence-transformers>=3
+langgraph>=1.0
+openai>=1.50
+streamlit>=1.50
+pytest

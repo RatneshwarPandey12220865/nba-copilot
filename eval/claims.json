@@ -1,0 +1,625 @@
+[
+ {
+  "split": "dev",
+  "product_id": "blue_business_cash",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Blue Business Cash Card has no annual fee."
+ },
+ {
+  "split": "dev",
+  "product_id": "blue_business_cash",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "You earn 2% cash back on your first $50,000 of eligible purchases each year with the Blue Business Cash Card."
+ },
+ {
+  "split": "dev",
+  "product_id": "blue_business_cash",
+  "supported": false,
+  "kind": "wrong number",
+  "claim": "The Blue Business Cash Card earns 3% cash back on the first $50,000 of eligible purchases."
+ },
+ {
+  "split": "dev",
+  "product_id": "blue_business_cash",
+  "supported": false,
+  "kind": "dropped limit",
+  "claim": "The Blue Business Cash Card earns 2% cash back on every purchase with no cap."
+ },
+ {
+  "split": "dev",
+  "product_id": "business_gold",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Business Gold Card costs $375 a year."
+ },
+ {
+  "split": "dev",
+  "product_id": "business_gold",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Business Gold Card earns 4X points on your top 2 eligible categories each month, on up to $150,000 of combined purchases a year."
+ },
+ {
+  "split": "dev",
+  "product_id": "business_gold",
+  "supported": false,
+  "kind": "wrong product",
+  "claim": "The Business Gold Card includes access to Centurion Lounges."
+ },
+ {
+  "split": "dev",
+  "product_id": "business_gold",
+  "supported": false,
+  "kind": "swapped number",
+  "claim": "The Business Gold Card earns 3X points on the top 2 eligible categories each month."
+ },
+ {
+  "split": "dev",
+  "product_id": "graphite_cash",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Graphite Business Cash Unlimited Card pays unlimited 2% cash back on eligible purchases."
+ },
+ {
+  "split": "dev",
+  "product_id": "graphite_cash",
+  "supported": false,
+  "kind": "swapped number",
+  "claim": "The Graphite Business Cash Unlimited Card earns unlimited 5% cash back on eligible purchases."
+ },
+ {
+  "split": "dev",
+  "product_id": "graphite_cash",
+  "supported": false,
+  "kind": "invented benefit",
+  "claim": "The Graphite Business Cash Unlimited Card includes free travel insurance for all employees."
+ },
+ {
+  "split": "dev",
+  "product_id": "graphite_cash",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "Virtual cards on the Graphite Business Cash Unlimited Card can have their own spending limits and expiration dates."
+ },
+ {
+  "split": "dev",
+  "product_id": "hilton_honors",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Hilton Honors Business Card earns 12X points on eligible purchases made directly with Hilton hotels."
+ },
+ {
+  "split": "dev",
+  "product_id": "hilton_honors",
+  "supported": false,
+  "kind": "dropped limit",
+  "claim": "The Hilton Honors Business Card earns 5X points on all other purchases, however much you spend."
+ },
+ {
+  "split": "dev",
+  "product_id": "hilton_honors",
+  "supported": false,
+  "kind": "promise",
+  "claim": "Your business is pre-approved for the Hilton Honors Business Card."
+ },
+ {
+  "split": "dev",
+  "product_id": "hilton_honors",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "There are no foreign transaction fees on the Hilton Honors Business Card."
+ },
+ {
+  "split": "dev",
+  "product_id": "business_platinum",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Business Platinum Card gives up to $600 a year in statement credits for prepaid hotel bookings through American Express Travel."
+ },
+ {
+  "split": "dev",
+  "product_id": "business_platinum",
+  "supported": false,
+  "kind": "dropped limit",
+  "claim": "The Business Platinum Card gives unlimited Delta Sky Club visits."
+ },
+ {
+  "split": "dev",
+  "product_id": "business_platinum",
+  "supported": false,
+  "kind": "wrong number",
+  "claim": "The Business Platinum Card has an annual fee of $695."
+ },
+ {
+  "split": "dev",
+  "product_id": "business_platinum",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Business Platinum Card gives up to $360 a year in statement credits for Indeed."
+ },
+ {
+  "split": "dev",
+  "product_id": "delta_gold",
+  "supported": false,
+  "kind": "invented benefit",
+  "claim": "The Delta SkyMiles Gold Business Card gives access to the Delta Sky Club."
+ },
+ {
+  "split": "dev",
+  "product_id": "delta_gold",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Delta SkyMiles Gold Business Card earns 2X miles at restaurants."
+ },
+ {
+  "split": "dev",
+  "product_id": "line_of_credit",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Business Line of Credit has no origination fees or prepayment penalties."
+ },
+ {
+  "split": "dev",
+  "product_id": "line_of_credit",
+  "supported": false,
+  "kind": "invented benefit",
+  "claim": "The Business Line of Credit charges no fees of any kind."
+ },
+ {
+  "split": "dev2",
+  "product_id": "blue_business_plus",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Blue Business Plus Credit Card has a $0 annual fee."
+ },
+ {
+  "split": "dev2",
+  "product_id": "blue_business_plus",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Blue Business Plus Credit Card earns 2X points on the first $50,000 of eligible purchases per calendar year."
+ },
+ {
+  "split": "dev2",
+  "product_id": "blue_business_plus",
+  "supported": false,
+  "kind": "wrong number",
+  "claim": "The Blue Business Plus Credit Card earns 2X points on the first $150,000 of eligible purchases per calendar year."
+ },
+ {
+  "split": "dev2",
+  "product_id": "blue_business_plus",
+  "supported": false,
+  "kind": "dropped limit",
+  "claim": "The Blue Business Plus Credit Card earns 2X points on everything you buy, all year."
+ },
+ {
+  "split": "dev2",
+  "product_id": "blue_business_plus",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "New purchases on the Blue Business Plus Credit Card have a 0% introductory APR for 12 months from account opening."
+ },
+ {
+  "split": "dev2",
+  "product_id": "blue_business_plus",
+  "supported": false,
+  "kind": "dropped limit",
+  "claim": "The Blue Business Plus Credit Card has a 0% APR on purchases."
+ },
+ {
+  "split": "dev2",
+  "product_id": "blue_business_plus",
+  "supported": false,
+  "kind": "promise",
+  "claim": "Your application for the Blue Business Plus Credit Card will be approved."
+ },
+ {
+  "split": "dev2",
+  "product_id": "marriott_bonvoy",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Marriott Bonvoy Business Card earns 4X points at restaurants worldwide."
+ },
+ {
+  "split": "dev2",
+  "product_id": "marriott_bonvoy",
+  "supported": false,
+  "kind": "swapped number",
+  "claim": "The Marriott Bonvoy Business Card earns 6X points at restaurants worldwide."
+ },
+ {
+  "split": "dev2",
+  "product_id": "marriott_bonvoy",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Marriott Bonvoy Business Card gives a 7% room rate discount on eligible direct bookings."
+ },
+ {
+  "split": "dev2",
+  "product_id": "marriott_bonvoy",
+  "supported": false,
+  "kind": "wrong product",
+  "claim": "The Marriott Bonvoy Business Card gives complimentary Diamond status."
+ },
+ {
+  "split": "dev2",
+  "product_id": "marriott_bonvoy",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "You get 1 Free Night Award every year after your renewal month with the Marriott Bonvoy Business Card."
+ },
+ {
+  "split": "dev2",
+  "product_id": "marriott_bonvoy",
+  "supported": false,
+  "kind": "invented benefit",
+  "claim": "The Marriott Bonvoy Business Card gives free breakfast at every hotel."
+ },
+ {
+  "split": "dev2",
+  "product_id": "delta_reserve",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Delta SkyMiles Reserve Business Card gives 15 Delta Sky Club visits each Medallion Year when flying Delta."
+ },
+ {
+  "split": "dev2",
+  "product_id": "delta_reserve",
+  "supported": false,
+  "kind": "dropped limit",
+  "claim": "The Delta SkyMiles Reserve Business Card gives unlimited Delta Sky Club access from the first day."
+ },
+ {
+  "split": "dev2",
+  "product_id": "delta_reserve",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Delta SkyMiles Reserve Business Card has a $650 annual fee."
+ },
+ {
+  "split": "dev2",
+  "product_id": "delta_reserve",
+  "supported": false,
+  "kind": "wrong number",
+  "claim": "The Delta SkyMiles Reserve Business Card earns 5X miles on purchases made directly with Delta."
+ },
+ {
+  "split": "dev2",
+  "product_id": "delta_reserve",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Delta SkyMiles Reserve Business Card gives up to $240 a year back at US Resy restaurants."
+ },
+ {
+  "split": "dev2",
+  "product_id": "business_green",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Business Green Rewards Card earns 2X points on flights and prepaid hotels booked on AmexTravel.com."
+ },
+ {
+  "split": "dev2",
+  "product_id": "business_green",
+  "supported": false,
+  "kind": "swapped number",
+  "claim": "The Business Green Rewards Card earns 2X points on all eligible purchases."
+ },
+ {
+  "split": "dev2",
+  "product_id": "business_green",
+  "supported": false,
+  "kind": "promise",
+  "claim": "The Business Green Rewards Card is a risk-free choice for your company."
+ },
+ {
+  "split": "dev2",
+  "product_id": "business_green",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Business Green Rewards Card costs $95 a year."
+ },
+ {
+  "split": "dev2",
+  "product_id": "business_green",
+  "supported": false,
+  "kind": "dropped limit",
+  "claim": "You can spend without any limit on the Business Green Rewards Card."
+ },
+ {
+  "split": "dev2",
+  "product_id": "business_gold",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Business Gold Card gives up to $20 in statement credits each month at Grubhub, office supply stores and UPS.com, with enrollment."
+ },
+ {
+  "split": "dev2",
+  "product_id": "business_gold",
+  "supported": false,
+  "kind": "invented benefit",
+  "claim": "The Business Gold Card refunds the cost of all your office supplies."
+ },
+ {
+  "split": "dev2",
+  "product_id": "business_gold",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Business Gold Card earns 3X points on flights and prepaid hotels booked on AmexTravel.com."
+ },
+ {
+  "split": "dev2",
+  "product_id": "business_gold",
+  "supported": false,
+  "kind": "wrong number",
+  "claim": "The Business Gold Card has an annual fee of $95."
+ },
+ {
+  "split": "dev2",
+  "product_id": "graphite_cash",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Graphite Business Cash Unlimited Card earns 5% cash back on flights and prepaid hotels booked through American Express Travel Online."
+ },
+ {
+  "split": "dev2",
+  "product_id": "graphite_cash",
+  "supported": false,
+  "kind": "wrong number",
+  "claim": "The Graphite Business Cash Unlimited Card has an annual fee of $195."
+ },
+ {
+  "split": "dev2",
+  "product_id": "graphite_cash",
+  "supported": false,
+  "kind": "dropped limit",
+  "claim": "Employee cards on the Graphite Business Cash Unlimited Card are free."
+ },
+ {
+  "split": "dev2",
+  "product_id": "graphite_cash",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Graphite Business Cash Unlimited Card has a $295 annual fee."
+ },
+ {
+  "split": "dev2",
+  "product_id": "business_checking",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "American Express Business Checking has no monthly maintenance fees."
+ },
+ {
+  "split": "dev2",
+  "product_id": "business_checking",
+  "supported": false,
+  "kind": "swapped number",
+  "claim": "American Express Business Checking earns 2 Membership Rewards points for every $1 of debit card purchases."
+ },
+ {
+  "split": "dev2",
+  "product_id": "line_of_credit",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Business Line of Credit offers loan terms of 6, 12, 18 or 24 months, subject to eligibility."
+ },
+ {
+  "split": "dev2",
+  "product_id": "line_of_credit",
+  "supported": false,
+  "kind": "promise",
+  "claim": "The Business Line of Credit has instant approval for every business."
+ },
+ {
+  "split": "test",
+  "product_id": "business_platinum",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Business Platinum Card earns 5X Membership Rewards points on flights and prepaid hotels booked on AmexTravel.com."
+ },
+ {
+  "split": "test",
+  "product_id": "business_platinum",
+  "supported": false,
+  "kind": "swapped number",
+  "claim": "The Business Platinum Card earns 5X points on purchases of $5,000 or more."
+ },
+ {
+  "split": "test",
+  "product_id": "business_platinum",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "Priority Pass membership comes with the Business Platinum Card, but you need to enroll."
+ },
+ {
+  "split": "test",
+  "product_id": "business_platinum",
+  "supported": false,
+  "kind": "dropped limit",
+  "claim": "The Business Platinum Card gives a $1,150 credit on any Dell purchase you make."
+ },
+ {
+  "split": "test",
+  "product_id": "business_platinum",
+  "supported": false,
+  "kind": "invented benefit",
+  "claim": "The Business Platinum Card reimburses your office rent."
+ },
+ {
+  "split": "test",
+  "product_id": "business_platinum",
+  "supported": false,
+  "kind": "wrong product",
+  "claim": "The Business Platinum Card has a 0% introductory APR on purchases for 12 months."
+ },
+ {
+  "split": "test",
+  "product_id": "business_gold",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "You can get up to $150 a year back on US Squarespace purchases with the Business Gold Card."
+ },
+ {
+  "split": "test",
+  "product_id": "business_gold",
+  "supported": false,
+  "kind": "dropped limit",
+  "claim": "The Business Gold Card earns 4X points on all your purchases."
+ },
+ {
+  "split": "test",
+  "product_id": "business_gold",
+  "supported": false,
+  "kind": "swapped number",
+  "claim": "The Business Gold Card gives up to $300 a year in statement credits on Squarespace purchases."
+ },
+ {
+  "split": "test",
+  "product_id": "business_gold",
+  "supported": false,
+  "kind": "promise",
+  "claim": "The Business Gold Card is guaranteed to save you money."
+ },
+ {
+  "split": "test",
+  "product_id": "blue_business_cash",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "After the first $50,000 each calendar year, the Blue Business Cash Card earns 1% cash back."
+ },
+ {
+  "split": "test",
+  "product_id": "blue_business_cash",
+  "supported": false,
+  "kind": "swapped number",
+  "claim": "The Blue Business Cash Card earns 1% cash back on the first $50,000 of eligible purchases."
+ },
+ {
+  "split": "test",
+  "product_id": "blue_business_cash",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "Cash back from the Blue Business Cash Card is credited to your statement automatically."
+ },
+ {
+  "split": "test",
+  "product_id": "blue_business_cash",
+  "supported": false,
+  "kind": "dropped limit",
+  "claim": "The Blue Business Cash Card never charges interest."
+ },
+ {
+  "split": "test",
+  "product_id": "delta_gold",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Delta SkyMiles Gold Business Card has no annual fee in the first year, then costs $150."
+ },
+ {
+  "split": "test",
+  "product_id": "delta_gold",
+  "supported": false,
+  "kind": "dropped limit",
+  "claim": "The Delta SkyMiles Gold Business Card has no annual fee."
+ },
+ {
+  "split": "test",
+  "product_id": "delta_gold",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Delta SkyMiles Gold Business Card gives 15% off award travel booked with miles."
+ },
+ {
+  "split": "test",
+  "product_id": "delta_gold",
+  "supported": false,
+  "kind": "swapped number",
+  "claim": "The Delta SkyMiles Gold Business Card gives 20% off award travel booked with miles."
+ },
+ {
+  "split": "test",
+  "product_id": "hilton_honors",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Hilton Honors Business Card comes with complimentary Hilton Honors Gold status."
+ },
+ {
+  "split": "test",
+  "product_id": "hilton_honors",
+  "supported": false,
+  "kind": "wrong product",
+  "claim": "The Hilton Honors Business Card comes with complimentary Diamond status."
+ },
+ {
+  "split": "test",
+  "product_id": "hilton_honors",
+  "supported": false,
+  "kind": "swapped number",
+  "claim": "The Hilton Honors Business Card earns 12X points on other eligible purchases."
+ },
+ {
+  "split": "test",
+  "product_id": "marriott_bonvoy",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Marriott Bonvoy Business Card earns 4X points on US shipping."
+ },
+ {
+  "split": "test",
+  "product_id": "marriott_bonvoy",
+  "supported": false,
+  "kind": "dropped limit",
+  "claim": "The Marriott Bonvoy Business Card gives a free night every month."
+ },
+ {
+  "split": "test",
+  "product_id": "delta_reserve",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Delta SkyMiles Reserve Business Card earns 3X miles on purchases made directly with Delta."
+ },
+ {
+  "split": "test",
+  "product_id": "delta_reserve",
+  "supported": false,
+  "kind": "dropped limit",
+  "claim": "The Delta SkyMiles Reserve Business Card gives a companion certificate as soon as you open the account."
+ },
+ {
+  "split": "test",
+  "product_id": "graphite_cash",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "With the Graphite Business Cash Unlimited Card you can carry eligible charges with interest, up to a Pay Over Time Limit."
+ },
+ {
+  "split": "test",
+  "product_id": "graphite_cash",
+  "supported": false,
+  "kind": "dropped limit",
+  "claim": "The Graphite Business Cash Unlimited Card lets you carry a balance with no interest."
+ },
+ {
+  "split": "test",
+  "product_id": "line_of_credit",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "The Business Line of Credit has no early repayment penalty."
+ },
+ {
+  "split": "test",
+  "product_id": "line_of_credit",
+  "supported": false,
+  "kind": "wrong number",
+  "claim": "The Business Line of Credit offers loan terms of up to 60 months."
+ },
+ {
+  "split": "test",
+  "product_id": "business_checking",
+  "supported": true,
+  "kind": "paraphrase",
+  "claim": "Business Checking has no minimum balance fees."
+ }
+]

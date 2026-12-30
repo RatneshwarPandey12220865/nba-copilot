@@ -1,0 +1,143 @@
+{
+  "rows": {
+    "transactions": 797815,
+    "customers": 5939,
+    "train": 12328,
+    "valid": 2659,
+    "test": 2787
+  },
+  "test_base_rate": 0.6175,
+  "classifiers": {
+    "recency_rule_baseline": {
+      "valid": {
+        "roc_auc": 0.6588,
+        "pr_auc": 0.6234,
+        "lift_top10": 1.3117
+      },
+      "test": {
+        "roc_auc": 0.6554,
+        "pr_auc": 0.7314,
+        "lift_top10": 1.2524
+      }
+    },
+    "logistic_regression": {
+      "valid": {
+        "roc_auc": 0.7528,
+        "pr_auc": 0.7839,
+        "lift_top10": 1.9073,
+        "brier": 0.1998
+      },
+      "test": {
+        "roc_auc": 0.7325,
+        "pr_auc": 0.8283,
+        "lift_top10": 1.5728,
+        "brier": 0.2186
+      }
+    },
+    "gradient_boosting": {
+      "valid": {
+        "roc_auc": 0.7543,
+        "pr_auc": 0.7835,
+        "lift_top10": 1.9073,
+        "brier": 0.2
+      },
+      "test": {
+        "roc_auc": 0.7351,
+        "pr_auc": 0.8289,
+        "lift_top10": 1.567,
+        "brier": 0.2204
+      }
+    }
+  },
+  "chosen": "gradient_boosting",
+  "auc_gain_over_recency_rule_95ci": [
+    0.0601,
+    0.0971
+  ],
+  "spend_ranking": {
+    "model_spearman": 0.5389,
+    "baseline_last_180d_spearman": 0.5271
+  },
+  "calibration": [
+    {
+      "predicted": 0.224,
+      "observed": 0.324
+    },
+    {
+      "predicted": 0.286,
+      "observed": 0.457
+    },
+    {
+      "predicted": 0.329,
+      "observed": 0.497
+    },
+    {
+      "predicted": 0.371,
+      "observed": 0.542
+    },
+    {
+      "predicted": 0.445,
+      "observed": 0.649
+    },
+    {
+      "predicted": 0.547,
+      "observed": 0.69
+    },
+    {
+      "predicted": 0.698,
+      "observed": 0.833
+    },
+    {
+      "predicted": 0.908,
+      "observed": 0.948
+    }
+  ],
+  "silhouette": {
+    "3": 0.277,
+    "4": 0.278,
+    "5": 0.296,
+    "6": 0.294
+  },
+  "segments": [
+    {
+      "index": "Tier 3",
+      "customers": 302,
+      "spend_180": 443.59,
+      "orders": 2.0,
+      "recency": 5.0,
+      "repeat_rate": 0.62
+    },
+    {
+      "index": "Tier 1",
+      "customers": 403,
+      "spend_180": 2449.21,
+      "orders": 7.0,
+      "recency": 9.0,
+      "repeat_rate": 0.94
+    },
+    {
+      "index": "Tier 5",
+      "customers": 713,
+      "spend_180": 158.95,
+      "orders": 1.0,
+      "recency": 94.0,
+      "repeat_rate": 0.42
+    },
+    {
+      "index": "Tier 4",
+      "customers": 645,
+      "spend_180": 417.95,
+      "orders": 1.0,
+      "recency": 105.0,
+      "repeat_rate": 0.49
+    },
+    {
+      "index": "Tier 2",
+      "customers": 724,
+      "spend_180": 890.62,
+      "orders": 3.0,
+      "recency": 47.0,
+      "repeat_rate": 0.74
+    }
+  ]
+}

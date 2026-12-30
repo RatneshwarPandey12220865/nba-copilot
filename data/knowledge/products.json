@@ -1,0 +1,650 @@
+[
+ {
+  "id": "business_platinum.fee",
+  "product_id": "business_platinum",
+  "product": "Business Platinum Card",
+  "title": "Annual fee",
+  "text": "The Business Platinum Card has an annual fee of $895.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_platinum.welcome",
+  "product_id": "business_platinum",
+  "product": "Business Platinum Card",
+  "title": "Welcome offer",
+  "text": "The Business Platinum Card welcome offer can be as high as 300,000 Membership Rewards points after spending $20,000 in the first 3 months. Welcome offers vary and an applicant may not be eligible for one.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_platinum.earn",
+  "product_id": "business_platinum",
+  "product": "Business Platinum Card",
+  "title": "Earning points",
+  "text": "The Business Platinum Card earns 5X Membership Rewards points on flights and prepaid hotels booked on AmexTravel.com. It earns 2X points on eligible purchases in key business categories or on purchases of $5,000 or more, on up to $2 million of these purchases per calendar year.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_platinum.hotel",
+  "product_id": "business_platinum",
+  "product": "Business Platinum Card",
+  "title": "Hotel credits",
+  "text": "The Business Platinum Card gives up to $600 a year in hotel statement credits, as up to $300 semi-annually, on prepaid Fine Hotels + Resorts or The Hotel Collection bookings through American Express Travel. The Hotel Collection requires a two-night minimum stay.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_platinum.lounge",
+  "product_id": "business_platinum",
+  "product": "Business Platinum Card",
+  "title": "Airport lounges",
+  "text": "The Business Platinum Card includes access to Centurion Lounges, 10 Delta Sky Club visits when flying on an eligible Delta flight, and Priority Pass membership, which requires enrollment.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_platinum.airline",
+  "product_id": "business_platinum",
+  "product": "Business Platinum Card",
+  "title": "Airline benefits",
+  "text": "The Business Platinum Card gives up to $200 per calendar year in statement credits for incidental fees at one selected qualifying airline. It also gives 35% points back when Pay with Points is used for flights with that airline through Amex Travel, up to 1,000,000 points back per calendar year.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_platinum.software",
+  "product_id": "business_platinum",
+  "product": "Business Platinum Card",
+  "title": "Software and technology credits",
+  "text": "The Business Platinum Card gives statement credits for business tools. These are up to $1,150 a year on U.S. Dell Technologies purchases, $250 a year after spending $600 with Adobe, and up to $300 a year on ChatGPT Business seats. Enrollment is required.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_platinum.hiring",
+  "product_id": "business_platinum",
+  "product": "Business Platinum Card",
+  "title": "Hiring and wireless credits",
+  "text": "The Business Platinum Card gives up to $360 a year in Indeed statement credits, as up to $90 quarterly, and up to $120 a year for U.S. wireless service, as up to $10 per month. Enrollment is required.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_platinum.highspend",
+  "product_id": "business_platinum",
+  "product": "Business Platinum Card",
+  "title": "High-spend benefits",
+  "text": "After $250,000 of eligible purchases in a calendar year on the Business Platinum Card, the business can unlock up to $2,400 in One AP statement credits and up to $1,200 in Amex Travel flight credits for use in the next calendar year.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_platinum.cashflow",
+  "product_id": "business_platinum",
+  "product": "Business Platinum Card",
+  "title": "Cash flow",
+  "text": "The Business Platinum Card has no preset spending limit. The amount that can be spent adapts to purchase, payment and credit history, so it is not unlimited spending. Pay Over Time on the Business Platinum Card lets the business carry eligible charges with interest, up to a Pay Over Time Limit. Charges that are not added to the Pay Over Time balance must be paid in full each month.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_gold.fee",
+  "product_id": "business_gold",
+  "product": "Business Gold Card",
+  "title": "Annual fee",
+  "text": "The Business Gold Card has an annual fee of $375.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_gold.welcome",
+  "product_id": "business_gold",
+  "product": "Business Gold Card",
+  "title": "Welcome offer",
+  "text": "The Business Gold Card welcome offer can be as high as 200,000 Membership Rewards points after spending $15,000 in the first 3 months. Welcome offers vary and an applicant may not be eligible for one.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_gold.earn",
+  "product_id": "business_gold",
+  "product": "Business Gold Card",
+  "title": "Earning points",
+  "text": "The Business Gold Card earns 4X points on the top 2 eligible categories each month, on the first $150,000 in combined purchases each calendar year. It earns 3X points on flights and prepaid hotels booked on AmexTravel.com and 1X points on other eligible purchases.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_gold.flexcredit",
+  "product_id": "business_gold",
+  "product": "Business Gold Card",
+  "title": "Flexible business credit",
+  "text": "The Business Gold Card gives up to $240 a year, as up to $20 in statement credits each month, on eligible U.S. purchases at Grubhub, office supply stores and shipments at UPS.com. Enrollment is required.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_gold.software",
+  "product_id": "business_gold",
+  "product": "Business Gold Card",
+  "title": "Software credits",
+  "text": "The Business Gold Card gives up to $300 a year in statement credits on ChatGPT Business seats and up to $150 a year on U.S. Squarespace purchases. Enrollment is required.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_gold.walmart",
+  "product_id": "business_gold",
+  "product": "Business Gold Card",
+  "title": "Walmart+ credit",
+  "text": "The Business Gold Card gives up to $12.95 plus applicable taxes back each month when it pays for a monthly Walmart+ membership.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_gold.cashflow",
+  "product_id": "business_gold",
+  "product": "Business Gold Card",
+  "title": "Cash flow",
+  "text": "The Business Gold Card has no preset spending limit. The amount that can be spent adapts to purchase, payment and credit history, so it is not unlimited spending. Pay Over Time on the Business Gold Card lets the business carry eligible charges with interest, up to a Pay Over Time Limit. Charges that are not added to the Pay Over Time balance must be paid in full each month.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "graphite_cash.fee",
+  "product_id": "graphite_cash",
+  "product": "Graphite Business Cash Unlimited Card",
+  "title": "Annual fee",
+  "text": "The Graphite Business Cash Unlimited Card has an annual fee of $295.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/graphite-business-cash-unlimited-card/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "graphite_cash.welcome",
+  "product_id": "graphite_cash",
+  "product": "Graphite Business Cash Unlimited Card",
+  "title": "Welcome offer",
+  "text": "The Graphite Business Cash Unlimited Card welcome offer can be as high as $2,000 cash back after spending $50,000 in the first 6 months. Welcome offers vary and an applicant may not be eligible for one.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/graphite-business-cash-unlimited-card/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "graphite_cash.earn",
+  "product_id": "graphite_cash",
+  "product": "Graphite Business Cash Unlimited Card",
+  "title": "Earning cash back",
+  "text": "The Graphite Business Cash Unlimited Card earns unlimited 2% cash back on eligible purchases. It earns 5% cash back on flights and prepaid hotels booked through American Express Travel Online. Cash back is received as Reward Dollars that can be redeemed as a statement credit.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/graphite-business-cash-unlimited-card/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "graphite_cash.employee",
+  "product_id": "graphite_cash",
+  "product": "Graphite Business Cash Unlimited Card",
+  "title": "Employee cards",
+  "text": "Employee cards on the Graphite Business Cash Unlimited Card cost $95 for the first five cards and $95 for each card after that. Employee Business Expense Cards with no annual fee are also available, and the owner can set spending limits.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/graphite-business-cash-unlimited-card/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "graphite_cash.virtual",
+  "product_id": "graphite_cash",
+  "product": "Graphite Business Cash Unlimited Card",
+  "title": "Virtual cards",
+  "text": "The Graphite Business Cash Unlimited Card supports virtual cards with their own spending limits and expiration dates, which can be changed or deactivated at any time.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/graphite-business-cash-unlimited-card/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "graphite_cash.highspend",
+  "product_id": "graphite_cash",
+  "product": "Graphite Business Cash Unlimited Card",
+  "title": "High-spend benefit",
+  "text": "After $250,000 of eligible purchases in a calendar year on the Graphite Business Cash Unlimited Card, the business can unlock up to $2,400 in One AP statement credits for the next calendar year.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/graphite-business-cash-unlimited-card/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "graphite_cash.cashflow",
+  "product_id": "graphite_cash",
+  "product": "Graphite Business Cash Unlimited Card",
+  "title": "Cash flow",
+  "text": "The Graphite Business Cash Unlimited Card has no preset spending limit. The amount that can be spent adapts to purchase, payment and credit history, so it is not unlimited spending. Pay Over Time on the Graphite Business Cash Unlimited Card lets the business carry eligible charges with interest, up to a Pay Over Time Limit. Charges that are not added to the Pay Over Time balance must be paid in full each month.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/graphite-business-cash-unlimited-card/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "blue_business_cash.fee",
+  "product_id": "blue_business_cash",
+  "product": "Blue Business Cash Card",
+  "title": "Annual fee",
+  "text": "The Blue Business Cash Card has a $0 annual fee.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "blue_business_cash.welcome",
+  "product_id": "blue_business_cash",
+  "product": "Blue Business Cash Card",
+  "title": "Welcome offer",
+  "text": "The Blue Business Cash Card welcome offer can be as high as a $500 statement credit after spending $5,000 in the first 3 months. Welcome offers vary and an applicant may not be eligible for one.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "blue_business_cash.earn",
+  "product_id": "blue_business_cash",
+  "product": "Blue Business Cash Card",
+  "title": "Earning cash back",
+  "text": "The Blue Business Cash Card earns 2% cash back on the first $50,000 of eligible purchases each calendar year and 1% cash back after that. Cash back is automatically credited to the statement.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "blue_business_cash.apr",
+  "product_id": "blue_business_cash",
+  "product": "Blue Business Cash Card",
+  "title": "Intro APR",
+  "text": "The Blue Business Cash Card has a 0% introductory APR on purchases for 12 months from account opening. After that the APR is variable, 17.24% to 28.99%.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "blue_business_cash.cashflow",
+  "product_id": "blue_business_cash",
+  "product": "Blue Business Cash Card",
+  "title": "Expanded Buying Power",
+  "text": "Expanded Buying Power on the Blue Business Cash Card lets the business spend above its credit limit. The extra amount is flexible and is not unlimited.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "blue_business_plus.fee",
+  "product_id": "blue_business_plus",
+  "product": "Blue Business Plus Credit Card",
+  "title": "Annual fee",
+  "text": "The Blue Business Plus Credit Card has a $0 annual fee.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "blue_business_plus.welcome",
+  "product_id": "blue_business_plus",
+  "product": "Blue Business Plus Credit Card",
+  "title": "Welcome offer",
+  "text": "The Blue Business Plus Credit Card welcome offer can be as high as 50,000 Membership Rewards points after spending $5,000 in the first 3 months. Welcome offers vary and an applicant may not be eligible for one.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "blue_business_plus.earn",
+  "product_id": "blue_business_plus",
+  "product": "Blue Business Plus Credit Card",
+  "title": "Earning points",
+  "text": "The Blue Business Plus Credit Card earns 2X points on the first $50,000 of eligible purchases each calendar year and 1X points after that.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "blue_business_plus.apr",
+  "product_id": "blue_business_plus",
+  "product": "Blue Business Plus Credit Card",
+  "title": "Intro APR",
+  "text": "The Blue Business Plus Credit Card has a 0% introductory APR on purchases for 12 months from account opening. After that the APR is variable, 17.24% to 28.99%, based on creditworthiness.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "blue_business_plus.cashflow",
+  "product_id": "blue_business_plus",
+  "product": "Blue Business Plus Credit Card",
+  "title": "Expanded Buying Power",
+  "text": "Expanded Buying Power on the Blue Business Plus Credit Card lets the business spend above its credit limit. The extra amount is flexible and is not unlimited.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_green.fee",
+  "product_id": "business_green",
+  "product": "Business Green Rewards Card",
+  "title": "Annual fee",
+  "text": "The Business Green Rewards Card has an annual fee of $95.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-green-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_green.welcome",
+  "product_id": "business_green",
+  "product": "Business Green Rewards Card",
+  "title": "Welcome offer",
+  "text": "The Business Green Rewards Card welcome offer is 15,000 Membership Rewards points after spending $3,000 in the first 3 months.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-green-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_green.earn",
+  "product_id": "business_green",
+  "product": "Business Green Rewards Card",
+  "title": "Earning points",
+  "text": "The Business Green Rewards Card earns 2X points on flights and prepaid hotels booked on AmexTravel.com or the Amex Travel App, and 1X points on other eligible purchases.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-green-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_green.cashflow",
+  "product_id": "business_green",
+  "product": "Business Green Rewards Card",
+  "title": "Cash flow",
+  "text": "The Business Green Rewards Card has no preset spending limit. The amount that can be spent adapts to purchase, payment and credit history, so it is not unlimited spending. Pay Over Time on the Business Green Rewards Card lets the business carry eligible charges with interest, up to a Pay Over Time Limit. Charges that are not added to the Pay Over Time balance must be paid in full each month.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-green-card-amex/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "delta_gold.fee",
+  "product_id": "delta_gold",
+  "product": "Delta SkyMiles Gold Business Card",
+  "title": "Annual fee",
+  "text": "The Delta SkyMiles Gold Business Card has a $0 introductory annual fee for the first year, then $150.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "delta_gold.welcome",
+  "product_id": "delta_gold",
+  "product": "Delta SkyMiles Gold Business Card",
+  "title": "Welcome offer",
+  "text": "The Delta SkyMiles Gold Business Card welcome offer can be as high as 85,000 bonus miles after spending $6,000 in the first 6 months. Welcome offers vary and an applicant may not be eligible for one.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "delta_gold.earn",
+  "product_id": "delta_gold",
+  "product": "Delta SkyMiles Gold Business Card",
+  "title": "Earning miles",
+  "text": "The Delta SkyMiles Gold Business Card earns 2X miles on purchases made directly with Delta, at restaurants, at U.S. shipping providers and on U.S. advertising in select media. Miles caps apply. It earns 1X miles on other purchases.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "delta_gold.flight",
+  "product_id": "delta_gold",
+  "product": "Delta SkyMiles Gold Business Card",
+  "title": "Flight benefits",
+  "text": "The Delta SkyMiles Gold Business Card gives a free first checked bag on Delta flights, a free second bag on domestic Delta flights, Zone 5 priority boarding and 15% off award travel booked with miles.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "delta_gold.credits",
+  "product_id": "delta_gold",
+  "product": "Delta SkyMiles Gold Business Card",
+  "title": "Delta credits",
+  "text": "The Delta SkyMiles Gold Business Card gives a $200 Delta flight credit after spending $10,000 in a year, and up to $150 back a year on prepaid Delta Stays bookings.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "delta_gold.fx",
+  "product_id": "delta_gold",
+  "product": "Delta SkyMiles Gold Business Card",
+  "title": "Foreign transaction fees",
+  "text": "The Delta SkyMiles Gold Business Card charges no foreign transaction fees.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "delta_platinum.fee",
+  "product_id": "delta_platinum",
+  "product": "Delta SkyMiles Platinum Business Card",
+  "title": "Annual fee",
+  "text": "The Delta SkyMiles Platinum Business Card has an annual fee of $350.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "delta_platinum.welcome",
+  "product_id": "delta_platinum",
+  "product": "Delta SkyMiles Platinum Business Card",
+  "title": "Welcome offer",
+  "text": "The Delta SkyMiles Platinum Business Card welcome offer can be as high as 100,000 bonus miles after spending $10,000 in the first 6 months. Welcome offers vary and an applicant may not be eligible for one.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "delta_platinum.flight",
+  "product_id": "delta_platinum",
+  "product": "Delta SkyMiles Platinum Business Card",
+  "title": "Flight benefits",
+  "text": "The Delta SkyMiles Platinum Business Card gives two free checked bags on domestic Delta flights, MQD Headstart and MQD Boost toward Medallion Status, and a place on the complimentary upgrade list.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "delta_reserve.fee",
+  "product_id": "delta_reserve",
+  "product": "Delta SkyMiles Reserve Business Card",
+  "title": "Annual fee",
+  "text": "The Delta SkyMiles Reserve Business Card has an annual fee of $650.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "delta_reserve.welcome",
+  "product_id": "delta_reserve",
+  "product": "Delta SkyMiles Reserve Business Card",
+  "title": "Welcome offer",
+  "text": "The Delta SkyMiles Reserve Business Card welcome offer can be as high as 125,000 bonus miles after spending $15,000 in the first 6 months. Welcome offers vary and an applicant may not be eligible for one.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "delta_reserve.earn",
+  "product_id": "delta_reserve",
+  "product": "Delta SkyMiles Reserve Business Card",
+  "title": "Earning miles",
+  "text": "The Delta SkyMiles Reserve Business Card earns 3X miles on purchases made directly with Delta, 1.5X miles on eligible transit, U.S. shipping and U.S. office supply store purchases, and 1X miles on other purchases.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "delta_reserve.lounge",
+  "product_id": "delta_reserve",
+  "product": "Delta SkyMiles Reserve Business Card",
+  "title": "Sky Club access",
+  "text": "The Delta SkyMiles Reserve Business Card gives 15 Delta Sky Club visits each Medallion Year when flying Delta. Unlimited access unlocks after $75,000 of purchases in a calendar year.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "delta_reserve.status",
+  "product_id": "delta_reserve",
+  "product": "Delta SkyMiles Reserve Business Card",
+  "title": "Medallion status",
+  "text": "The Delta SkyMiles Reserve Business Card gives $2,500 Medallion Qualification Dollars each Medallion Qualification Year, plus $1 MQD for each $10 of purchases.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "delta_reserve.companion",
+  "product_id": "delta_reserve",
+  "product": "Delta SkyMiles Reserve Business Card",
+  "title": "Companion certificate",
+  "text": "The Delta SkyMiles Reserve Business Card gives a companion certificate each year after renewal for a domestic, Caribbean or Central American round trip. Taxes and fees of $22 to $250 apply.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "delta_reserve.credits",
+  "product_id": "delta_reserve",
+  "product": "Delta SkyMiles Reserve Business Card",
+  "title": "Dining and travel credits",
+  "text": "The Delta SkyMiles Reserve Business Card gives up to $240 a year at U.S. Resy restaurants, up to $120 a year on U.S. rideshare and up to $250 a year on prepaid Delta Stays bookings.",
+  "source_url": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "marriott_bonvoy.fee",
+  "product_id": "marriott_bonvoy",
+  "product": "Marriott Bonvoy Business Card",
+  "title": "Annual fee",
+  "text": "The Marriott Bonvoy Business Card has an annual fee of $125.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "marriott_bonvoy.welcome",
+  "product_id": "marriott_bonvoy",
+  "product": "Marriott Bonvoy Business Card",
+  "title": "Welcome offer",
+  "text": "The Marriott Bonvoy Business Card welcome offer is 75,000 Marriott Bonvoy bonus points after spending $6,000 in the first 6 months.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "marriott_bonvoy.earn",
+  "product_id": "marriott_bonvoy",
+  "product": "Marriott Bonvoy Business Card",
+  "title": "Earning points",
+  "text": "The Marriott Bonvoy Business Card earns 6X points at hotels participating in Marriott Bonvoy. It earns 4X points at restaurants worldwide, at U.S. gas stations, on U.S. wireless services and on U.S. shipping, and 2X points on other purchases.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "marriott_bonvoy.hotel",
+  "product_id": "marriott_bonvoy",
+  "product": "Marriott Bonvoy Business Card",
+  "title": "Hotel benefits",
+  "text": "The Marriott Bonvoy Business Card gives a 7% room rate discount on eligible direct bookings, complimentary Gold Elite status and 15 Elite Night Credits each calendar year.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "marriott_bonvoy.freenight",
+  "product_id": "marriott_bonvoy",
+  "product": "Marriott Bonvoy Business Card",
+  "title": "Free nights",
+  "text": "The Marriott Bonvoy Business Card gives 1 Free Night Award each year after the renewal month, and another after spending $60,000 in a calendar year. Each award covers one night redeemed at or under 35,000 points.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "marriott_bonvoy.apr",
+  "product_id": "marriott_bonvoy",
+  "product": "Marriott Bonvoy Business Card",
+  "title": "APR",
+  "text": "The Marriott Bonvoy Business Card has a variable APR on purchases of 19.99% to 28.99%, based on creditworthiness.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "marriott_bonvoy.fx",
+  "product_id": "marriott_bonvoy",
+  "product": "Marriott Bonvoy Business Card",
+  "title": "Foreign transaction fees",
+  "text": "The Marriott Bonvoy Business Card charges no foreign transaction fees.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "hilton_honors.fee",
+  "product_id": "hilton_honors",
+  "product": "Hilton Honors Business Card",
+  "title": "Annual fee",
+  "text": "The Hilton Honors Business Card has an annual fee of $195.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "hilton_honors.welcome",
+  "product_id": "hilton_honors",
+  "product": "Hilton Honors Business Card",
+  "title": "Welcome offer",
+  "text": "The Hilton Honors Business Card limited time offer is 150,000 Hilton Honors bonus points and a Free Night Reward after spending $8,000 in the first 6 months. The offer ends on 1/13/27.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "hilton_honors.earn",
+  "product_id": "hilton_honors",
+  "product": "Hilton Honors Business Card",
+  "title": "Earning points",
+  "text": "The Hilton Honors Business Card earns 12X points on eligible purchases made directly with Hilton hotels. It earns 5X points on other eligible purchases on the first $100,000 per calendar year, and 3X points after that.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "hilton_honors.hotel",
+  "product_id": "hilton_honors",
+  "product": "Hilton Honors Business Card",
+  "title": "Hilton credits and status",
+  "text": "The Hilton Honors Business Card gives up to $240 a year in statement credits for Hilton purchases, as up to $60 each quarter, and complimentary Hilton Honors Gold status. Spending $40,000 in a calendar year can earn an upgrade to Diamond status.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "hilton_honors.apr",
+  "product_id": "hilton_honors",
+  "product": "Hilton Honors Business Card",
+  "title": "APR",
+  "text": "The Hilton Honors Business Card has a variable APR on purchases of 19.99% to 28.99%, based on creditworthiness.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "hilton_honors.fx",
+  "product_id": "hilton_honors",
+  "product": "Hilton Honors Business Card",
+  "title": "Foreign transaction fees",
+  "text": "The Hilton Honors Business Card charges no foreign transaction fees.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "line_of_credit.fee",
+  "product_id": "line_of_credit",
+  "product": "Business Line of Credit",
+  "title": "Fees",
+  "text": "The Business Line of Credit has no origination fees, annual fees, application fees or prepayment penalties. It charges fixed monthly loan fees that are shown upfront.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "line_of_credit.terms",
+  "product_id": "line_of_credit",
+  "product": "Business Line of Credit",
+  "title": "Loan terms",
+  "text": "The Business Line of Credit offers 6, 12, 18 or 24 month installment loan terms, subject to eligibility.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "line_of_credit.apply",
+  "product_id": "line_of_credit",
+  "product": "Business Line of Credit",
+  "title": "Applying",
+  "text": "Businesses can apply online for the Business Line of Credit. It is subject to approval.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_checking.fee",
+  "product_id": "business_checking",
+  "product": "Business Checking",
+  "title": "Fees",
+  "text": "American Express Business Checking has no monthly maintenance fees and no minimum balance fees.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/",
+  "retrieved": "2026-12-29"
+ },
+ {
+  "id": "business_checking.earn",
+  "product_id": "business_checking",
+  "product": "Business Checking",
+  "title": "Interest and points",
+  "text": "American Express Business Checking earns interest, and earns 1 Membership Rewards point for every $2 of eligible Business Debit Card purchases.",
+  "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/",
+  "retrieved": "2026-12-29"
+ }
+]

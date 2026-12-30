@@ -1,0 +1,129 @@
+{
+  "retrieval": {
+    "queries": 40,
+    "tfidf": {
+      "hit_at_1": 0.575,
+      "hit_at_3": 0.8,
+      "mrr_at_10": 0.696,
+      "ms_per_query": 3.08,
+      "missed_top3": [
+        "How much does the Platinum business card cost per year?",
+        "We advertise for staff on Indeed, is there a credit?",
+        "card with a year of no interest on purchases",
+        "flat rate rebate with no ceiling",
+        "website builder subscription reimbursement",
+        "borrow money and repay in monthly installments",
+        "business bank account that pays interest",
+        "get some points back when paying for airfare with points"
+      ]
+    },
+    "dense": {
+      "hit_at_1": 0.775,
+      "hit_at_3": 0.9,
+      "mrr_at_10": 0.844,
+      "ms_per_query": 116.187,
+      "missed_top3": [
+        "card with a year of no interest on purchases",
+        "flat rate rebate with no ceiling",
+        "4X categories cap on Gold",
+        "restaurant credit through Resy"
+      ]
+    },
+    "hybrid": {
+      "hit_at_1": 0.8,
+      "hit_at_3": 0.85,
+      "mrr_at_10": 0.844,
+      "ms_per_query": 87.567,
+      "missed_top3": [
+        "We advertise for staff on Indeed, is there a credit?",
+        "card with a year of no interest on purchases",
+        "flat rate rebate with no ceiling",
+        "website builder subscription reimbursement",
+        "borrow money and repay in monthly installments",
+        "get some points back when paying for airfare with points"
+      ]
+    }
+  },
+  "claim_checker": {
+    "dev": 24,
+    "dev2": 35,
+    "test": 30,
+    "dev2_full_checker": {
+      "false_claims_blocked": "18/18",
+      "true_claims_kept": "15/17",
+      "balanced_accuracy": 0.941
+    },
+    "dev_threshold_grid": {
+      "0.1": 0.875,
+      "0.3": 0.875,
+      "0.5": 0.875,
+      "0.7": 0.875,
+      "0.8": 0.875,
+      "0.9": 0.875,
+      "0.95": 0.833
+    },
+    "threshold_used": 0.5,
+    "on_test": {
+      "no_checker": {
+        "false_claims_blocked": "0/17",
+        "true_claims_kept": "13/13",
+        "balanced_accuracy": 0.5
+      },
+      "rules_only": {
+        "false_claims_blocked": "5/17",
+        "true_claims_kept": "13/13",
+        "balanced_accuracy": 0.647
+      },
+      "nli_only": {
+        "false_claims_blocked": "14/17",
+        "true_claims_kept": "11/13",
+        "balanced_accuracy": 0.835
+      },
+      "full_checker": {
+        "false_claims_blocked": "15/17",
+        "true_claims_kept": "11/13",
+        "balanced_accuracy": 0.864
+      }
+    },
+    "test_errors": [
+      {
+        "claim": "After the first $50,000 each calendar year, the Blue Business Cash Card earns 1% cash back.",
+        "supported": true,
+        "kind": "paraphrase",
+        "score": 0.15
+      },
+      {
+        "claim": "The Hilton Honors Business Card comes with complimentary Hilton Honors Gold status.",
+        "supported": true,
+        "kind": "paraphrase",
+        "score": 0.188
+      },
+      {
+        "claim": "The Hilton Honors Business Card earns 12X points on other eligible purchases.",
+        "supported": false,
+        "kind": "swapped number",
+        "score": 0.98
+      },
+      {
+        "claim": "The Marriott Bonvoy Business Card gives a free night every month.",
+        "supported": false,
+        "kind": "dropped limit",
+        "score": 0.944
+      }
+    ]
+  },
+  "recommendation": {
+    "card_mix": {
+      "blue_business_plus": 1205,
+      "blue_business_cash": 1081,
+      "graphite_cash": 327,
+      "business_gold": 121,
+      "hilton_honors": 49,
+      "marriott_bonvoy": 4
+    },
+    "same_pick_if_points_worth_x0.5": 0.505,
+    "same_pick_if_points_worth_x0.75": 0.941,
+    "same_pick_if_points_worth_x1.25": 0.532,
+    "same_pick_if_points_worth_x1.5": 0.505
+  }
+}
